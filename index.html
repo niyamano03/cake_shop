@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sweet Crumb | Rich Chocolate Perfection</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Tapestry&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;700&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#ffffff",
+              "tertiary": "#8a4a36",
+              "outline": "#827470",
+              "on-primary-fixed-variant": "#5d4037",
+              "on-primary-fixed": "#2c160e",
+              "on-background": "#F1DFD3",
+              "inverse-primary": "#e7bdb1",
+              "secondary-fixed": "#D4AF37",
+              "secondary-fixed-dim": "#f6be39",
+              "on-primary-container": "#fffcff",
+              "background": "#1A120B",
+              "surface-bright": "#2C1E12",
+              "primary-fixed": "#ffdbd0",
+              "error": "#ba1a1a",
+              "on-surface-variant": "#D0C5AF",
+              "secondary-container": "#D4AF37",
+              "tertiary-fixed": "#ffdbd0",
+              "surface-container-high": "#3D332B",
+              "primary-fixed-dim": "#e7bdb1",
+              "primary": "#D4AF37",
+              "on-tertiary": "#ffffff",
+              "on-error-container": "#93000a",
+              "error-container": "#ffdad6",
+              "outline-variant": "#4A3F35",
+              "on-tertiary-container": "#fffbff",
+              "primary-container": "#3D332B",
+              "on-tertiary-fixed": "#390c01",
+              "tertiary-fixed-dim": "#ffb59e",
+              "tertiary-container": "#a8624c",
+              "on-primary": "#1A120B",
+              "surface-variant": "#2C1E12",
+              "surface-container-lowest": "#120D08",
+              "surface-container-low": "#1F160E",
+              "surface": "#1A120B",
+              "on-surface": "#F1DFD3",
+              "surface-container": "#2C1E12",
+              "on-tertiary-fixed-variant": "#713623",
+              "on-secondary": "#1A120B",
+              "inverse-on-surface": "#1A120B",
+              "surface-container-highest": "#3D332B",
+              "on-secondary-container": "#1A120B",
+              "on-secondary-fixed": "#1A120B",
+              "secondary": "#D4AF37",
+              "inverse-surface": "#F1DFD3",
+              "on-secondary-fixed-variant": "#5c4300",
+              "surface-tint": "#D4AF37",
+              "surface-dim": "#140E09"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(26, 18, 11, 0.4) 0%, rgba(44, 30, 18, 0.9) 100%);
+        }
+        .no-line-rule { border: none !important; }
+        .glass-cta {
+            background: rgba(212, 175, 55, 0.15);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.3);
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar (Shared Component - Components_16) -->
+<nav class="fixed top-0 w-full z-50 bg-transparent backdrop-blur-md no-line-rule tonal-shift-only">
+<div class="flex justify-between items-center px-12 py-6 max-w-screen-2xl mx-auto w-full">
+<div class="text-2xl font-bold text-[#D4AF37] tracking-tighter font-headline">Sweet Crumb</div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="font-headline font-light tracking-wide text-[#D4AF37] border-b border-[#D4AF37]/30 pb-1" href="#">Menu</a>
+<a class="font-headline font-light tracking-wide text-[#F1DFD3]/80 hover:text-[#D4AF37] transition-colors" href="#">Our Story</a>
+<a class="font-headline font-light tracking-wide text-[#F1DFD3]/80 hover:text-[#D4AF37] transition-colors" href="#">The Atelier</a>
+<a class="font-headline font-light tracking-wide text-[#F1DFD3]/80 hover:text-[#D4AF37] transition-colors" href="#">Gift Boxes</a>
+<a class="font-headline font-light tracking-wide text-[#F1DFD3]/80 hover:text-[#D4AF37] transition-colors" href="#">Locations</a>
+</div>
+<div class="flex items-center space-x-6 text-[#F1DFD3]">
+<button class="hover:bg-[#3D332B]/50 transition-all duration-300 p-2 rounded-full flex items-center active:scale-95">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="bg-[#D4AF37] text-[#1A120B] px-6 py-2 rounded-full font-headline font-medium tracking-wide hover:opacity-90 transition-opacity active:scale-95">
+                    Order Now
+                </button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full flex items-center justify-end overflow-hidden">
+    
+    <!-- Background -->
+    <div class="absolute inset-0 z-0">
+        <img 
+            src="./images/pexels-caroline-veronez-112078470-10153294.jpg"
+            class="w-full h-full object-cover object-center scale-105"
+            alt="Decadent chocolate cake with rich ganache"
+        />
+        <div class="absolute inset-0 hero-gradient"></div>
+    </div>
+
+    <!-- Content -->
+    <div class="relative z-10 text-right px-10 max-w-3xl mr-10">
+        
+      <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight tracking-tight" 
+    style="font-family: 'Tapestry', cursive;">
+    Indulge in Rich 
+    <span class="text-[#D4AF37]">Chocolate Perfection</span>
+</h1>
+
+        <p class="text-xl md:text-2xl text-[#F1DFD3]/90 font-light mb-10 leading-relaxed">
+            Handcrafted cakes made with love, freshness, and premium ingredients.
+        </p>
+
+        <div class="flex flex-col md:flex-row items-end justify-end gap-6">
+            
+            <button class="glass-cta text-[#F1DFD3] px-10 py-4 rounded-xl font-semibold tracking-wide hover:scale-105 transition-transform duration-300 flex items-center gap-2">
+                Reserve Yours
+                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+            </button>
+
+            <button class="border-2 border-[#D4AF37]/40 text-[#D4AF37] px-10 py-4 rounded-xl font-semibold tracking-wide hover:bg-[#D4AF37]/10 transition-colors duration-300">
+                View Menu
+            </button>
+
+        </div>
+    </div>
+
+    <!-- Scroll Icon -->
+    <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-[#D4AF37]/60 animate-bounce">
+        <span class="material-symbols-outlined text-3xl">keyboard_double_arrow_down</span>
+    </div>
+
+</section>
+<!-- Discover the Collections -->
+<section class="py-32 px-8 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+<div class="max-w-xl">
+<span class="text-[#D4AF37] font-bold tracking-widest text-xs uppercase mb-3 block">Curated Selection</span>
+<h2 class="text-4xl md:text-5xl font-headline text-on-surface leading-tight">Discover the Collections</h2>
+</div>
+<a class="text-[#D4AF37] font-semibold flex items-center gap-2 group" href="#">
+                        Explore All Categories
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">trending_flat</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Collection 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-bright mb-6">
+<img alt="Signature Truffles Collection" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKt5v0NDadchYYJEqlWer9UzwRkzzGTSJJsOlY9SqXp1ElJ6WWvN-aviCydbLWUbtemZTULmtJ2dEtlIkHJc1SCi1cpswOHuSdckcQ5K8Ued_rLsq3hOvk5DN5MIKqQh4TocNlnRTpHT11cNFH8UeGtLaZ3Z41XZ8zu2EaDx0cJ7JckwP8rU98oADX5d21CyN-sahC6F48oPsRGKq1V6f9vTDPBOPH2mkEtQQ-JXn-heq1W0CpeRc44G8Py1pwyQqdVEQNEIBxBpk"/>
+<div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"></div>
+</div>
+<h3 class="text-2xl font-headline text-[#F1DFD3] mb-2">Signature Truffles</h3>
+<p class="text-[#D0C5AF] font-light">Ethereal ganache centers enrobed in single-origin dark chocolate.</p>
+</div>
+<!-- Collection 2 -->
+<div class="group cursor-pointer md:mt-12">
+<div class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-bright mb-6">
+<img alt="Artisan Pastries Collection" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBuc_tI7gh4jStRE-ckYQZd_uc59sWapAf6x1R7ygAs7Le7Di-7ARSaG-3biwpMouTxXF-HMGnLqpyNww_UBkWbkcDaambzWmjabhQX_6oKQvegXkQp4vM8_7YdofpRTeq_IZKDKl3OIyMBMjN6qtSrtS6iE-Qq6MJqDhnVt0amQUmJErtW3YkiZHfAZPBZE1LiGb6DIN-JmK1HbLU8Te_GAhFKH6T2XynY4T7MoXFN1kCY39ZgRZCa75Ir0lU4KPOQHAe691s39U"/>
+<div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"></div>
+</div>
+<h3 class="text-2xl font-headline text-[#F1DFD3] mb-2">Artisan Pastries</h3>
+<p class="text-[#D0C5AF] font-light">Morning essentials crafted with 84-layer traditional French folding.</p>
+</div>
+<!-- Collection 3 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[4/5] overflow-hidden rounded-xl bg-surface-bright mb-6">
+<img alt="Celebration Cakes Collection" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMdDNGXMYhKRsEL3H9z9qAmBBqW4Pm3D7Qw3iok67WX8d-1AhVvxbonieSGNGzQy5vH3KvtzrzUKxDrMMTc_f516v6SEubdF0ZixM7JW4fUpVEvofdrTeZX420MZoa61JTXnKoUVR7ls5g2dTtUR3bQp70xUsHslqeIzDiX06TWxiyR1z3i3I2rQo6uAqEEyrN6fgip3v56C4hIupefmdTGy6VXM-r5uWSmwCigXHvlkpZcqHlRgnD1vZ_g9sK6aLPCrZhQivmbe8"/>
+<div class="absolute inset-0 bg-black/30 group-hover:bg-black/10 transition-colors"></div>
+</div>
+<h3 class="text-2xl font-headline text-[#F1DFD3] mb-2">Celebration Cakes</h3>
+<p class="text-[#D0C5AF] font-light">The centerpiece for your most cherished milestones.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Baked with Heart (Asymmetric Bento) -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-5 order-2 md:order-1">
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-32 h-32 bg-[#D4AF37]/10 rounded-full mix-blend-screen opacity-50 blur-3xl"></div>
+<img alt="Our head baker at work" class="rounded-2xl w-full shadow-2xl relative z-10 border border-[#D4AF37]/10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUXu83ms_tU8M8SeqSXNP1c6UBu8zm4rn2KQRVh-d4VbMCxf9rC-loo_SJWbLTgdltNk2X4sfSK4E-B84Cz_DP84HyP8pTFa_cgGI64Hl3QBkYqX5nMNlQ4AentSwTht_9DJtbaNyrFFVB334HFKI2MTNkHEJmzhXc_qlJzjNS_oVALfm3DDUp5d1p60hKrBCmcoNoq95957CFvYcxPMCPH5QDuT4SYWTGfXjjEBina0FGfXtsBU-4obyZOna0yTfq4Yd3GzjOPC0"/>
+
+</div>
+</div>
+<div class="md:col-span-7 order-1 md:order-2 space-y-8">
+<span class="text-[#D4AF37] font-bold tracking-widest text-xs uppercase">Our Philosophy</span>
+<h2 class="text-4xl md:text-6xl font-headline leading-tight text-[#F1DFD3]">Baked with Heart, <br/>Served with Passion</h2>
+<p class="text-lg text-[#D0C5AF] leading-relaxed font-light">
+                            At Sweet Crumb, we believe that the best flavors come from patience and premium sourcing. We work exclusively with fair-trade cacao farmers and local dairy cooperatives to ensure every bite supports a sustainable ecosystem.
+                        </p>
+<div class="grid grid-cols-2 gap-8 pt-4">
+<div>
+<h4 class="font-headline text-xl text-[#D4AF37] mb-2">Ethical Cacao</h4>
+<p class="text-sm text-[#D0C5AF]">Directly traded from small family-owned plantations in South America.</p>
+</div>
+<div>
+<h4 class="font-headline text-xl text-[#D4AF37] mb-2">Farm to Crust</h4>
+<p class="text-sm text-[#D0C5AF]">Organic flour and pasture-raised eggs delivered every morning.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Daily Specialties -->
+<section class="py-32 bg-surface">
+<div class="px-8 max-w-7xl mx-auto mb-16">
+<h2 class="text-4xl font-headline text-on-surface">Our Daily Specialties</h2>
+<p class="text-[#D0C5AF] mt-4">Freshly pulled from the oven every morning at 7:00 AM.</p>
+</div>
+<div class="flex overflow-x-auto pb-12 px-8 gap-8 no-scrollbar snap-x">
+<!-- Specialty 1 -->
+<div class="min-w-[400px] snap-center bg-surface-container-lowest rounded-2xl overflow-hidden group border border-[#D4AF37]/5 hover:border-[#D4AF37]/20 transition-all">
+<div class="h-64 overflow-hidden relative">
+<img alt="Dark Forest Gateau" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0GghOCnuV_Wj0gZF5dj047IKEJBSZxK_gQQ4fg0Ehb9fSIaBfoIWQZYJqfPwk5aTUpNDSvKSqUjPTJAcs4SjGI3xX1JZn5I2qcYyuSGvLxTQfFS_9EMP4zz3gzfJSB--mTBLtNbG4RJ-GcH-lvjz_wc3s-7DW6lQ1nB0nb4H3Ue-NtrvudtvHyOuqT7cakKWQo0Xwh5oby1_7JD6iLaAwtV3SNkLGQmnkdBDEIFcg-dsjiJ9FjwXsQz0CHV_-jgPv-NI0D4IU_aQ"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-headline text-[#F1DFD3]">Dark Forest Gateau</h3>
+<span class="text-[#D4AF37] font-bold">$48</span>
+</div>
+<div class="flex gap-2 mb-6">
+<span class="px-3 py-1 bg-[#D4AF37]/20 text-[#D4AF37] text-xs font-bold rounded-full">Bestseller</span>
+<span class="px-3 py-1 bg-surface-container-high text-[#D0C5AF] text-xs font-bold rounded-full">Nut Free</span>
+</div>
+<button class="w-full py-3 rounded-lg bg-surface-container-high hover:bg-[#D4AF37] hover:text-[#1A120B] transition-colors text-[#D4AF37] font-semibold">Quick Add</button>
+</div>
+</div>
+<!-- Specialty 2 -->
+<div class="min-w-[400px] snap-center bg-surface-container-lowest rounded-2xl overflow-hidden group border border-[#D4AF37]/5 hover:border-[#D4AF37]/20 transition-all">
+<div class="h-64 overflow-hidden relative">
+<img alt="Salted Caramel Tart" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-GrLqt7lWRwg-Ncf3VO8IGFk6t7tHEMUz8co3Xf53KmUqK0NeT8GkfXe-FAA6M6w8kwGqlhbL4JpMgtT8fl6djo_isdnCyrBGRMnVI_ddiJ2pKHfrRbS6lluI3XOivo_-rz7Sa_88meM2sUt9Ad5HFlUIkyyZzvBH6hwrPlKCWZFFKAKH6UDk7xgHviUJKFPRu3wROrcMT2omdirfPhHVvwdl_cYP_pJeLEkTWjbC7NgMTsCToLmvQX5PkFG0tmyYXW5BRoIyZd0"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-headline text-[#F1DFD3]">Salted Caramel Tart</h3>
+<span class="text-[#D4AF37] font-bold">$34</span>
+</div>
+<div class="flex gap-2 mb-6">
+<span class="px-3 py-1 bg-[#D4AF37]/20 text-[#D4AF37] text-xs font-bold rounded-full">Award Winning</span>
+</div>
+<button class="w-full py-3 rounded-lg bg-surface-container-high hover:bg-[#D4AF37] hover:text-[#1A120B] transition-colors text-[#D4AF37] font-semibold">Quick Add</button>
+</div>
+</div>
+<!-- Specialty 3 -->
+<div class="min-w-[400px] snap-center bg-surface-container-lowest rounded-2xl overflow-hidden group border border-[#D4AF37]/5 hover:border-[#D4AF37]/20 transition-all">
+<div class="h-64 overflow-hidden relative">
+<img alt="Triple Chocolate Brownie" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDe52h3lu5ChiEzo4a_tiQ4Sw2R4KU9-tEzJDJb5a4igxoILmQa6Meqjpi1SsKMtjSE2QGONmsq6xmR-F3_kM2AceigzFL0ba7qAaLBv6jM3CMaeltIbX8KCmxN5hmzVf3f9vBXFNwb6DqHDFyXBSwENU4sZvUopAtHdEijmMPTmuUaKjURwUrJkQRi_6Nl3bg3mGBoHSwclCRAwMytYi3yzBrHxm_-VQ82LBZvuIFQNQDSCRmQei9Z3_BQosahCffyGmGVSXyO-8A"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/0 transition-colors"></div>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-2xl font-headline text-[#F1DFD3]">Fudgy Triple Brownie</h3>
+<span class="text-[#D4AF37] font-bold">$12</span>
+</div>
+<div class="flex gap-2 mb-6">
+<span class="px-3 py-1 bg-surface-container-high text-[#D0C5AF] text-xs font-bold rounded-full">Limited Batch</span>
+</div>
+<button class="w-full py-3 rounded-lg bg-surface-container-high hover:bg-[#D4AF37] hover:text-[#1A120B] transition-colors text-[#D4AF37] font-semibold">Quick Add</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component - Components_16) -->
+<footer class="w-full border-t border-[#D0C5AF]/10 bg-[#1A120B]">
+<div class="flex flex-col md:flex-row justify-between items-center px-16 py-12 gap-8 max-w-screen-2xl mx-auto">
+<div class="text-xl font-bold text-[#D4AF37] font-headline">Sweet Crumb</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-headline leading-relaxed text-[#D0C5AF] hover:text-[#F2CA50] transition-colors text-sm" href="#">Privacy Policy</a>
+<a class="font-headline leading-relaxed text-[#D0C5AF] hover:text-[#F2CA50] transition-colors text-sm" href="#">Terms of Service</a>
+<a class="font-headline leading-relaxed text-[#D0C5AF] hover:text-[#F2CA50] transition-colors text-sm" href="#">Wholesale</a>
+<a class="font-headline leading-relaxed text-[#D0C5AF] hover:text-[#F2CA50] transition-colors text-sm" href="#">Careers</a>
+<a class="font-headline leading-relaxed text-[#D0C5AF] hover:text-[#F2CA50] transition-colors text-sm" href="#">Contact Us</a>
+</div>
+<div class="text-[#D0C5AF]/60 font-headline leading-relaxed text-sm">
+                © 2024 Sweet Crumb Artisanal Bakery. All Rights Reserved.
+            </div>
+</div>
+</footer>
+</body></html>
